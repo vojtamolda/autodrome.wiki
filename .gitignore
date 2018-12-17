@@ -1,0 +1,5 @@
+# PyCharm & CLion projects
+.idea/
+
+# Pesky macOS folder attributes
+.DS_Store
